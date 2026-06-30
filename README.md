@@ -1,236 +1,173 @@
-Smart Resume Intelligence
-AI-Powered Resume Screening & Candidate Ranking System
-Project Description
+# 🤖 AI-Powered Resume Screening System
 
-Smart Resume Intelligence is an AI-powered web application designed to automate the resume screening process for recruiters and HR professionals. The system analyzes resumes, compares them with a job description using Artificial Intelligence, calculates candidate scores, ranks applicants, and presents the results through an interactive dashboard.
+An AI-powered Resume Screening and Candidate Ranking web application that automatically analyzes resumes, matches them with job descriptions, calculates candidate scores, and ranks applicants based on AI-powered semantic analysis.
 
-Instead of manually reviewing hundreds of resumes, recruiters can upload multiple resumes, paste a job description, and receive an AI-generated shortlist within seconds.
+---
 
-Problem Statement
+# 📌 Project Overview
 
-Recruiters spend significant time manually reviewing resumes. This process is:
+Recruiters often receive hundreds of resumes for a single job opening. Manually reviewing every resume is time-consuming and inefficient.
 
-Time-consuming
-Error-prone
-Difficult to scale
-Subjective
-Inefficient for large hiring campaigns
+The AI-Powered Resume Screening System automates this process by extracting information from resumes, comparing it with the job description using Artificial Intelligence, and generating a ranked list of candidates.
 
-This project solves these issues using AI-powered semantic analysis and automated candidate ranking.
+The system helps recruiters quickly identify the most suitable candidates while reducing hiring time and improving accuracy.
 
- Objectives
-Automate resume screening
-Reduce hiring time
-Improve candidate matching
-Rank resumes using AI
-Extract resume information automatically
-Generate recruiter-friendly reports
-Improve hiring accuracy
-Target Users
-HR Professionals
-Recruiters
-Talent Acquisition Teams
-Startups
-IT Companies
-Placement Cells
-Educational Institutions
- Key Features
- Resume Upload
-Upload multiple resumes
-Drag & Drop support
-PDF support
-DOCX support
-TXT support
-Batch processing (up to 50 resumes)
-Job Description Input
+---
 
-Recruiter simply pastes:
+# 🎯 Objectives
 
-Required Skills
-Experience
-Technologies
-Responsibilities
- AI Resume Analysis
+- Automate resume screening
+- Reduce recruiter workload
+- Improve hiring efficiency
+- AI-based resume ranking
+- Extract candidate information automatically
+- Compare resumes with Job Description
+- Export screening results
+
+---
+
+# 🚀 Features
+
+## Resume Upload
+- Upload single or multiple resumes
+- Supports PDF, DOCX, and TXT formats
+- Maximum batch upload support
+
+---
+
+## Resume Parsing
 
 The system automatically extracts:
 
-Candidate Name
-Email Address
-Phone Number
-Skills
-Education
-Experience
-Projects
-Certifications
- Semantic Matching
+- Candidate Name
+- Email Address
+- Phone Number
+- Skills
+- Education
+- Experience
+- Certifications
+- Projects
 
-Instead of matching only keywords, the system understands context using AI.
+---
 
-Example:
+## Job Description Matching
 
-Job Description
+Recruiters simply paste the Job Description.
 
-React Developer with REST APIs and Tailwind CSS
+The AI compares:
 
-Resume
+- Required Skills
+- Experience
+- Technologies
+- Education
+- Keywords
 
-Built frontend applications using React.js and API integration
+and generates an AI Match Score.
 
-AI understands these are highly related.
+---
 
- Candidate Scoring
+## AI Resume Ranking
 
 Each resume receives:
 
-Overall Match Score
-Skill Score
-Experience Score
-Education Score
-Missing Skills
-Confidence Score
- Candidate Ranking
+- Overall Match Score
+- Skill Match
+- Experience Match
+- Education Match
+- Missing Skills
+- Candidate Rank
 
-The system sorts applicants from:
+---
 
-Highest Score
-
-↓
-
-Lowest Score
-
-CSV Export
-
-Recruiters can export:
-
-Candidate Name
-Match Score
-Skills
-Contact Details
-Experience
-⚠ Duplicate Detection
-
-Detects duplicate resumes before processing.
-
- Progress Tracking
+## Candidate Dashboard
 
 Displays:
 
-Upload Progress
-Parsing Progress
-AI Analysis Progress
-Estimated Time Remaining
- Dashboard
+- Candidate List
+- Resume Score
+- Skills Breakdown
+- Resume Status
+- Experience
+- Contact Details
 
-Displays:
+---
 
-Recruiter
-    │
-    ▼
-Enter Job Description
-    │
-    ▼
-Upload Multiple Resumes
-    │
-    ▼
-Resume Parser
-    │
-    ▼
-Information Extraction
-    │
-    ▼
-Gemini AI Analysis
-    │
-    ▼
-Semantic Matching
-    │
-    ▼
-Score Calculation
-    │
-    ▼
-Candidate Ranking
-    │
-    ▼
-Dashboard
-    │
-    ▼
-CSV Export
- System Architecture
-Recruiter
-    │
-    ▼
-Enter Job Description
-    │
-    ▼
-Upload Multiple Resumes
-    │
-    ▼
-Resume Parser
-    │
-    ▼
-Information Extraction
-    │
-    ▼
-Gemini AI Analysis
-    │
-    ▼
-Semantic Matching
-    │
-    ▼
-Score Calculation
-    │
-    ▼
-Candidate Ranking
-    │
-    ▼
-Dashboard
-    │
-    ▼
-CSV Export
+## CSV Export
 
+Recruiters can export the final ranked candidates into CSV format.
 
- Working Flow
-Start
+---
 
-↓
+# 🧠 AI Workflow
 
-Paste Job Description
-
-↓
-
-Upload Resumes
-
-↓
-
+```
+Resume Upload
+        │
+        ▼
 Resume Parsing
+        │
+        ▼
+Information Extraction
+        │
+        ▼
+Job Description Matching
+        │
+        ▼
+Semantic AI Analysis
+        │
+        ▼
+Score Calculation
+        │
+        ▼
+Resume Ranking
+        │
+        ▼
+Dashboard
+        │
+        ▼
+CSV Export
+```
 
-↓
+---
 
-Extract Candidate Information
+# 🏗️ System Architecture
 
-↓
+```
+              User
+                │
+                ▼
+        Resume Upload
+                │
+                ▼
+     Resume Parser Module
+                │
+                ▼
+     Information Extraction
+                │
+                ▼
+ Job Description Matching
+                │
+                ▼
+      Gemini AI Analysis
+                │
+                ▼
+      Candidate Scoring
+                │
+                ▼
+      Resume Ranking
+                │
+                ▼
+      Dashboard Results
+                │
+                ▼
+        CSV Export
+```
 
-AI Matching
+---
 
-↓
+# 📂 Project Structure
 
-Calculate Score
-
-↓
-
-Rank Candidates
-
-↓
-
-Display Dashboard
-
-↓
-
-Export CSV
-
-↓
-
-End
- Project Structure
+```
 Resume-Screening-System
 │
 ├── src
@@ -238,9 +175,8 @@ Resume-Screening-System
 │   ├── routes
 │   ├── lib
 │   ├── hooks
-│   ├── utils
 │   ├── styles
-│   └── assets
+│   └── utils
 │
 ├── public
 │
@@ -248,82 +184,126 @@ Resume-Screening-System
 ├── tsconfig.json
 ├── vite.config.ts
 ├── bun.lock
-├── README.md
-└── .gitignore
- Functional Modules
-Module 1
+└── README.md
+```
 
-Job Description Input
+---
+
+# ⚙️ Technologies Used
+
+## Frontend
+
+- React 19
+- TypeScript
+- Tailwind CSS
+- TanStack Start
+- Vite
+
+---
+
+## Backend
+
+- TanStack Server Functions
+
+---
+
+## Artificial Intelligence
+
+- Google Gemini AI
+- Semantic Resume Matching
+
+---
+
+## Development Tools
+
+- Git
+- GitHub
+- VS Code
+- Lovable AI
+
+---
+
+# 📊 Working Process
+
+### Step 1
+
+Upload one or multiple resumes.
 
 ↓
 
-Module 2
+### Step 2
 
-Resume Upload
-
-↓
-
-Module 3
-
-Resume Parsing
+The parser extracts candidate information.
 
 ↓
 
-Module 4
+### Step 3
 
-AI Resume Matching
-
-↓
-
-Module 5
-
-Candidate Ranking
+Recruiter enters the Job Description.
 
 ↓
 
-Module 6
+### Step 4
 
-Dashboard
+Gemini AI compares resumes with the Job Description.
 
 ↓
 
-Module 7
+### Step 5
 
-CSV Export
+The system calculates candidate scores.
 
- Performance Metrics
-Resume Processing Speed
-Match Accuracy
-Time Saved
-Candidate Ranking Accuracy
-AI Confidence Score
- Security
-Client-side file processing where applicable
-No permanent resume storage (unless configured)
-Secure AI API integration
-Input validation
-Duplicate detection
- Future Enhancements
-User Authentication
-Recruiter Dashboard
-Candidate Login
-ATS Compatibility Score
-Resume Improvement Suggestions
-AI Interview Questions
-Interview Scheduling
-Email Notifications
-Cloud Database Integration
-Analytics Dashboard
-Multi-language Resume Support
- Advantages
-Faster hiring
-Reduced manual effort
-Better candidate matching
-AI-assisted decision making
-Modern responsive interface
-Easy CSV export
-Supports multiple resumes
-Scalable architecture
+↓
+
+### Step 6
+
+Candidates are ranked from highest to lowest score.
+
+↓
+
+### Step 7
+
+Recruiter views results on the dashboard.
+
+↓
+
+### Step 8
+
+Export results in CSV format.
+
+---
+
+# 📈 Future Enhancements
+
+- User Authentication
+- Recruiter Dashboard
+- Candidate Login
+- Interview Recommendation
+- AI Chat Assistant
+- Resume Feedback
+- Resume Improvement Suggestions
+- ATS Score Prediction
+- Email Notifications
+- Cloud Database Integration
+
+---
+
+# 💡 Advantages
+
+- Saves recruiter time
+- Faster hiring process
+- AI-powered matching
+- Easy to use
+- Supports multiple resumes
+- Accurate ranking
+- Modern UI
+- Exportable reports
+
+---
+
+
+# ⭐ If you like this project
+
 <img width="1868" height="1005" alt="image" src="https://github.com/user-attachments/assets/5cb9abb1-46b1-4ae2-bfca-920b10b096b1" />
 
  Developed By
