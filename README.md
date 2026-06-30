@@ -123,31 +123,37 @@ Estimated Time Remaining
 
 Displays:
 
-Total Resumes Processed
-AI Accuracy
-Time Saved
-Ranked Candidate List
-Candidate Details
-⚙ Technology Stack
-Frontend
-React 19
-TypeScript
-Tailwind CSS
-TanStack Start
-Vite
-Backend
-TanStack Server Functions
-Artificial Intelligence
-Google Gemini AI
-Semantic Similarity
-Resume Parsing
-Skill Extraction
-AI Ranking
-Development Tools
-Git
-GitHub
-VS Code
-Lovable AI
+Recruiter
+    │
+    ▼
+Enter Job Description
+    │
+    ▼
+Upload Multiple Resumes
+    │
+    ▼
+Resume Parser
+    │
+    ▼
+Information Extraction
+    │
+    ▼
+Gemini AI Analysis
+    │
+    ▼
+Semantic Matching
+    │
+    ▼
+Score Calculation
+    │
+    ▼
+Candidate Ranking
+    │
+    ▼
+Dashboard
+    │
+    ▼
+CSV Export
  System Architecture
 Recruiter
     │
@@ -180,6 +186,8 @@ Dashboard
     │
     ▼
 CSV Export
+
+
  Working Flow
 Start
 
